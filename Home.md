@@ -81,9 +81,9 @@ I am currently operating a Picoh robot using a Raspberry Pi with an attached tou
 - two 5V power supplies,
 - Mobile WiFi module,
 - Mechanical switch.
-- LED indicator for showing active camera
+- LED indicator for showing when the camera is active
 
-## Sensors
+## Sensors
 
 - Microphone
 - Touch interface to interact with the user interface
