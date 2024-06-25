@@ -1,4 +1,13 @@
+# Libraries
+
+- MQTT
+- ProtoBuff
+  ToDo: find the version number
+  Why am I using these libraries?
+
 ## Control flow
+
+Event driven architecture
 
 This code is built using a microservice architecture to ensure scalability. To make each service as stateless as possible, all service states and configurations are stored in a centralised database and loaded upon request. MQTT is used as the message broker to exchange messages, commands, and images between the services.
 
@@ -32,6 +41,13 @@ In this centralised approach, microservices only interact with the state machine
 ![High level state machine diagram](https://github.com/msahmed1/SAR_for_habit_formation/blob/development/documentation/state_machine_architecture_diagram_V1.png)
 
 ## Reactive Layer (Subsumption Architecture)
+
+The reactive layer uses a Subsumption Architecture how is it that can implement this?
+
+The subsumption architecture allows for a layering of behaviors where each layer represents a level of behavioral complexity and can suppress or inhibit the layers below it.
+
+- **Behavior**: Each behavior represents a layer in the architecture and has access to sensory input and can produce an output.
+- **Arbitrator**: Decides which behavior's output is allowed to control the robot by determining which layer should have control.
 
 The subsumption architecture is used for reactive control in robotics because it allows the robot to respond promptly to environmental stimuli. It consists of layers of behaviour, where each layer can subsume the functionality of the layers below it.
 
