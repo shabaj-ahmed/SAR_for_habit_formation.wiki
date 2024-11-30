@@ -21,3 +21,10 @@ Why do I need a user interface?
 
 - Warning screen: This is a hidden screen incase the user tries to do something they should not do
 - Error screen: This is displayed incase of a fatal error and it shows the error message being displayed
+
+Display the conversion history
+* Text is displayed as a chatroom style
+
+- Check in page
+    - For when the robot is interacting with the participant
+    - For when I want to ask questions to record survey responses

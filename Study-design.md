@@ -1,0 +1,1 @@
+Check in process starts when the user clicks the check in button on the check in page
