@@ -3,6 +3,7 @@
 During this study, you will be practising a healthy behaviour. The robot will provide encouragement and ask you questions to help you reflect on why this behaviour is important to you.
 
 # Installation and Set Up
+![Final study setup showing how the complete setup with the touchscreen placed behind the robot](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg)
 
 ## Enviroment
 
@@ -11,6 +12,7 @@ During this study, you will be practising a healthy behaviour. The robot will pr
 - Manual Return: If the robot cannot return to its charger on its own, please pick it up and place it back on the docking station.
 
 ## Set up instructions
+
 1. Turn on the WiFi router
     * Press and hold the power button until the indicator light turns on.
     * The white cable is only providing power to the router; you can disconnect it and put it somewhere else that has a better reception.
