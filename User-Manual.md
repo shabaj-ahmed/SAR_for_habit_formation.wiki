@@ -39,7 +39,7 @@ During this study, you will be practising a healthy behaviour. The robot will pr
 4. Respond verbally to each question.
 5. Once all questions are answered, the robot will return to its docking station automatically.
 
-## Troubleshooting & Tips
+# Troubleshooting & Tips
 * If the robot does not respond: Ensure the WiFi is on and the robot is powered. Restart the Raspberry Pi if needed.
 * If the robot does not return to its charger: Pick it up and manually place it back on the docking station.
 * If the robot does not understand your response: Try speaking clearly and in a quiet space.
