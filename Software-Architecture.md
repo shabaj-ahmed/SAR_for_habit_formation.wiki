@@ -1,10 +1,22 @@
-# Microservice Architecture
+This project follows a microservice architecture where each service operates statelessly by storing configurations and states in a centralised database. MQTT is used as a message broker to handle inter-service communication.
 
-The codebase is based on a microservice architecture to ensure scalability. To manage the behaviour of the robot a centralised control system that uses state machines to orchestrate behaviour was implemented, ensuring that the robot's behaviour is coherent and appropriate. The benefits of this approach are
+The robot's behaviour is governed by a three-layered control system:
+1. High-Level Finite State Machine (FSM) – Manages primary system states.
+2. Behavior Tree (BT) – Orchestrates complex behaviours.
+3. Reactive Layer – Handles immediate responses to environmental stimuli.
 
-* Centralised decision-making: The state machines process data and orchestrate the behaviour of the robot, preventing conflicts.
-* Stateless: All service states and configurations are stored in a centralised SQL database, ensuring fault tolerance
-* MQTT broker: Between-service communication is through MQTT allowing for modular, scalable, and low-latency communication between services.
+This architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness.
+
+
+## Advantages of This Approach
+
+- Centralised Decision Making: The state machines act as central points for decision-making, ensuring that the robot's state is always considered before any action is taken, preventing conflicts.
+- Simplified Debugging and Maintenance: With all decisions passing through a known point, tracking issues and understanding behaviour becomes more manageable.
+- Consistency in Behaviour: Ensures predictable and logical interactions.
+- Stateless: All service states and configurations are stored in a centralised SQL database, ensuring fault tolerance
+
+
+Note: This approach introduces some latency due to centralised processing. However, since this study is not time-sensitive or safety-critical, minor latency is acceptable.
 
 
 ## Stateless Services
@@ -20,9 +32,7 @@ The database operates as a service and updates states through MQTT topic subscri
 
 ## Centralised Decision-Making Logic
 
-The system follows an event-driven communication model, enabling the robot to process stimuli and state changes dynamically,
-
-This codebase employs an event-driven architecture with a hybrid state machine with:
+The system follows an event-driven communication model, enabling the robot to process stimuli and state changes dynamically, To manage the behaviour of the robot a centralised control system that uses a hybrid state machine to orchestrate behaviour was implemented, ensuring that the robot's behaviour is coherent and appropriate. The two layers of the hybrid state machine are:
 
 * Reactive layer using the subsumption architecture for handling critical events like emergency stops with priority-based arbitration.
 * Deliberative layer using a Finite State Machine (FSM) to control state activation based on high-level states and a behaviour tree for structured high-level complex behaviour orchestration while maintaining reactivity to new events.
