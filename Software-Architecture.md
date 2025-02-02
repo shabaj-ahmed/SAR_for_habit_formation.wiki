@@ -24,6 +24,7 @@ Services remain stateless, retrieving necessary state information from the centr
 
 The database operates as a service and updates variables through topic subscriptions. Transient data is stored separately from permanent study data for analysis.
 
+
 ## Centralised Decision-Making Logic
 
 The FSM controls service activation while behaviour trees orchestrate tasks.
@@ -53,6 +54,7 @@ The FSM manages high-level states, ensuring appropriate service activation.
 * State Management: Controls when services activate/deactivate.
 * Hierarchical Control: Ensures service execution aligns with robot state.
 
+
 #### Behavior Tree (BT)
 
 * Orchestrates complex behaviours while maintaining reactivity.
@@ -81,9 +83,53 @@ The system follows an event-driven communication model, enabling the robot to pr
 * Services are notified of state changes and start processing accordingly.
 * Event batching allows multiple messages to be processed together for efficiency.
 
+
 ### Between-Service Communication
 
 MQTT facilitates service-to-service communication, ensuring:
 
 * Selective activation: Behavior trees start/stop required services.
 * Acknowledgement-based state control: Services confirm activation before proceeding.
+
+
+## Within-Service Communication
+
+To reduce MQTT load, Python queues manage intra-service communication, ensuring:
+
+* Simplicity: Avoids MQTT overhead for internal operations.
+* Scalability: Can be extended with MQTT if needed.
+* Responsiveness: Real-time event propagation within services.
+
+
+## Between-Service Communication
+
+MQTT facilitates service-to-service communication, ensuring:
+
+* Selective activation: Behavior trees start/stop required services.
+* Acknowledgement-based state control: Services confirm activation before proceeding.
+
+
+## MQTT Topics
+
+Each topic has a defined data type and use case:
+
+* Command Topics: FSM to service activation commands.
+* Status Topics: Service state updates.
+* Sensor Topics: Continuous peripheral monitoring.
+
+
+## Messaging Patterns
+
+* Request-Response: Used for status updates and service commands.
+* Fire-and-Forget: Used for continuous data like heartbeats.
+* Publish-Subscribe: Used for broadcasting state changes.
+
+
+# Conclusion
+
+This hybrid architecture ensures:
+
+* Scalability: Microservice design supports modular expansion.
+* Robustness: Stateless services recover seamlessly from failures.
+* Transparency: UI and summarized interactions keep participants informed.
+* Flexibility: Event-driven messaging allows dynamic, responsive behaviour.
