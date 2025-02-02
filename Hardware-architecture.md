@@ -2,7 +2,6 @@
 
 Technical requirements for a social robot,
 For robots to engage in sophisticated social interactions such as face-to-face, it needs:
-
 - Audiovisual processing
 - Social signal processing
 - Action selection
@@ -34,27 +33,7 @@ I am currently operating a Picoh robot using a Raspberry Pi with an attached tou
 - Vector 2.0,
 - Raspberry Pi 5,
 - Micro SD card,
-- Raspberry Pi camera 3,
 - USB microphone,
-- 7-inch touchscreen display,
-- USB speaker,
-- two 5V power supplies,
+- Raspberry Pi Touch display 2
+- Raspberry Pi 5V power supplies,
 - Mobile WiFi module,
-- Mechanical switch.
-- LED indicator for showing when the camera is active
-
-## Sensors
-
-- Microphone
-- Touch interface to interact with the user interface
-- Camera
-- on/off switch
-- Real-time clock
-- Proximity/sonar sensor to detect someone's presence in the room during reminder time???
-
-## Actuators
-
-- Speaker
-- LED matrix
-- Servos on robot to turn head
-- Serovs on robot lip to display neutral, smile or frown.
