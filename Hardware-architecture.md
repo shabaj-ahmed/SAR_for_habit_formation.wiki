@@ -1,3 +1,4 @@
+![Final study setup showing how the complete setup with the touchscreen placed behind the robot](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg)
 # Choce of robot
 
 Technical requirements for a social robot,
