@@ -1,13 +1,8 @@
 # Libraries
-
-- MQTT
-- ProtoBuff
-  ToDo: find the version number
-  Why am I using these libraries?
+All pytoh libraries that have been used in the project have beensaved in the requirments.txt file in the projects root directory.
 
 # API's used
-
-Azure speech recogmintion
+Google cloud speech recogmintion
 
 ## Control flow
 The state machine uses a *hybrid architecture* consisting of a reactive and deliberate layer. The reactive layer should use the subsumption design architecture, and the deliberate layer should use either a behaviour tree or a finite state machine to manage complex hierarchical or stateful behaviours. Both architectures are used to provide a flexible and capable control system.
@@ -29,6 +24,9 @@ I have used a centralised control system that uses state machines to orchestrate
 - Simplified Debugging and Maintenance: With all decisions passing through a known point, tracking issues and understanding behaviour becomes more manageable.
 - Consistency in Behaviour: Ensures that the robot's actions are always consistent with its current state, as defined by the state machines.
 - Distributed data processing: Although the state machine decides which services should start and stop, the data processing occurs in each service
+
+
+Since this is a long terms study it was important to be able to handle and manage errors appropriately.
 
 ### State less service
 Services opperate statelessly, when they run they will collect data from the databse to inform where their current state is. In this way if a service has to shutdown or restart, it can start from close to where it was last. Variables are initialised when the service is first run and state specific variables are stored in the SQL databse and retrived when the service start up again. This is particularly useful if the robot was interacting with a participant and a connection was lost, this way the robot can reboot and start from where it left off.
@@ -105,6 +103,8 @@ The deliberative layer is designed to manage complex, hierarchical, and stateful
 
 The shutdown/termination sequence is there to safely close any running programs and save the data instead of killing everything in one go
 
+The user interface service is allways running. It is never turned off. It only reacts to the messages sent but the other services.
+
 ### Finite State Machine
 The finite state machine controls the highlevel state. So that services that come online can confirm if they can opperate and under which conditions.
 
@@ -120,6 +120,8 @@ Priority level:
   2.  Mood
   3.  Idle animation
 - Low priority
+
+The FSM is useful multiple behaviours use the same servies as it would let the services know which onces can be active and what behaviours it can output.
 
 ### Behaviour Tree
 The behaviour tree orchestrates complex behaviours. Only one behaviour is able to run at a time in the current setup.
@@ -185,6 +187,23 @@ List all publishers and subscriber including the message type i.e. comman, fire 
 This way I can ensure that the topics are complely define
 
 On start up all MQTT service send a message to the behaviour tree notifying it that they are in standby. Services only start when the behaviour tree sends a activation request.
+
+### Messaging Patterns:
+1. Request-Response: For direct queries and actions requiring immediate responses.
+    - Status updates
+    - service commands to turn on different behaviour
+2. Fire-and-Forget: For simple, one-way signals with no expected response.
+    - Continuous data such as
+        - Heartbeat
+        - Peripheral signals such as internet connection, internet speed, button presses or sensor updates, camera active, microphone status
+        - silence detected
+        - Robot configurations
+        - Screen settings
+        - Messages outgoing/received
+        - User events such as button presses
+3. Publish-Subscribe: For broadcasting state changes and enabling event-driven behavior.
+    - State changes
+
 
 ### Fire and follow up
 - State machine start/stop command
