@@ -42,16 +42,14 @@ Each state transition implements setup and cleanup actions to manage transitions
 
 ### Messaging Interaction Patterns
 
-* Request-Reply: Wait for a response before proceeding.
-* Fire and Follow-up: Continue processing while awaiting a response.
-* Fire and Forget: Send a message without waiting for an acknowledgement.
-
+* Request-Response: Wait for a response before proceeding, e.g. service commands.
+* Fire and Forget: Send a message without waiting for an acknowledgement, e.g. service heartbeat.
 
 ### Between-Service Communication
 
 MQTT facilitates service-to-service communication, ensuring:
 
-* Selective activation: Behavior trees start/stop required services.
+* Selective activation: Behaviour trees start/stop required services.
 * Acknowledgement-based state control: Services confirm activation before proceeding.
 
 
@@ -62,22 +60,6 @@ To reduce MQTT load, Python queues manage intra-service communication, ensuring:
 * Simplicity: Avoids MQTT overhead for internal operations.
 * Responsiveness: Real-time event propagation within services.
 * Synchronised: FIFO message processing leading to predictable performance
-
-
-## MQTT Topics
-
-Each topic has a defined data type and use case:
-
-* Command Topics: FSM to service activation commands.
-* Status Topics: Service state updates.
-* Sensor/event Topics: Continuous peripheral monitoring.
-
-
-## Messaging Patterns
-
-* Request-Response: Used for status updates and service commands.
-* Fire-and-Forget: Used for continuous data like heartbeats.
-* Publish-Subscribe: Used for broadcasting state changes.
 
 
 # Conclusion
