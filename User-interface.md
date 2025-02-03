@@ -1,5 +1,6 @@
 # Uuser interface
-There are a total of 4 screens in this user interface. The purpose of the user interface is to provide feedback on what the robot is currently doing and to trigger user events, transparency on what data the robot is processing and edit configurations. The user interface was a Web App written in Flask
+
+The decision to use a screen was used for transparency of the data collected, and to provide an additional method of interacting with the robot that extends beyond voice dialogue. There are a total of 4 web pages in this user interface. The purpose of the user interface is to provide feedback on what the robot is currently doing and to trigger user events, transparency on what data the robot is processing and edit configurations. The user interface was a Web App written in Flask
 
 ## Home
 
@@ -32,6 +33,8 @@ There are options for changing some of the robot’s configurations in the setti
 ![Print screen showing the settings page](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/settings_1.png)
 
 
-# Dialogue messages
+# Error handlening
+
+Since this is a long-term study, it was important to be able to handle and manage errors appropriately.
 
 - Error screen: This is displayed in case of a fatal error and it shows the error message being displayed
