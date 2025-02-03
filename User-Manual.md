@@ -1,15 +1,13 @@
-# Purpose of the Study
+During this study, you will be practising a healthy behaviour. The robot will encourage and ask you questions to help you reflect on why this behaviour is important to you.
 
-During this study, you will be practising a healthy behaviour. The robot will provide encouragement and ask you questions to help you reflect on why this behaviour is important to you.
-
-# Installation and Set Up
 ![Final study setup showing how the complete setup with the touchscreen placed behind the robot](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg)
 
 ## Enviroment
 
-- Quiet Location: The robot uses microphones to listen to your responses. Choose a quiet location to ensure it hears you clearly.
-- Good Lighting: The robot relies on its cameras to return to its docking station. Place it in a well-lit area to help it navigate.
-- Manual Return: If the robot cannot return to its charger on its own, please pick it up and place it back on the docking station.
+* Quiet Location: The robot uses microphones to listen to your responses. Choose a quiet location to ensure it hears you clearly.
+* Good Lighting: The robot relies on its cameras to return to its docking station. Place it in a well-lit area to help it navigate.
+* Manual Return: If the robot cannot return to its charger on its own, please pick it up and place it back on the docking station.
+
 
 ## Set up instructions
 
