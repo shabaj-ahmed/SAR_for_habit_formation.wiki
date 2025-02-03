@@ -244,7 +244,7 @@ Wants=network-online.target
 [Service]
 Type=simple
 ExecStartPre=/bin/sleep 2
-ExecStart=/bin/bash -l /home/pi/hri_study/SAR_for_habit_formation/bash.sh
+ExecStart=/bin/bash -l /home/pi/Documents/hri_study/SAR_for_habit_formation/bash.sh
 User=pi
 WorkingDirectory=/home/pi
 Environment="DISPLAY=:0"
