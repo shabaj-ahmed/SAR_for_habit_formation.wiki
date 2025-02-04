@@ -2,7 +2,8 @@
 # Within study questionnaire
 The following questions are based on motivational interviewing questions. On Wednesday and Saturday, daily habit scale measures of automaticity questionnaire are asked to assess if the behaviour is becoming easier to perform. At the end of the week on Sunday, the 13-item motivational thought frequency questionnaire is asked to determine if the participant’s motivation to perform the behaviour changes throughout the study.
 
-Questions asked on day 1 only: set expectations and understand the participant’s starting point:
+### Questions asked on day 1 only
+Set expectations and understand the participant’s starting point:
 1. Did you exercise today?
 2. How are you feeling about starting your behaviour change journey?
 3. Have you tried to change your behaviour before?
