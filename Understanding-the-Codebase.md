@@ -36,6 +36,8 @@ This service connects to a chatbot API and is the robot's dialogue manager.
 
 ## State management
 
+The state machine uses a hybrid architecture consisting of a reactive and deliberate layer. The reactive layer uses the subsumption design architecture, and the deliberate layer uses either a behaviour tree or a finite state machine to manage complex hierarchical or stateful behaviours. Both architectures are used to provide a flexible and capable control system.
+
 On each update, the BehaviourBranch would update its orchestrator, which in turn commands the services. The branch defines which services run together, and its orchestrator defines how they are sequenced and controlled.
 
 The behaviour branch Initialises and tears down its services.
@@ -53,6 +55,10 @@ In this centralised approach, all the data is passed through the state machine, 
 
 
 ## Share libraries
+
+shared_libraries hold modules containing functions, classes, or variables used across multiple services
+* MQTT config. it should include all the available topics
+* custom_logging.py could establish a logging setup to be used throughout all services.
 
 
 ## Configuration
