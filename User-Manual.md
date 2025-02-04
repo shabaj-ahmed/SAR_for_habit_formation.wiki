@@ -42,3 +42,6 @@ During this study, you will be practising a healthy behaviour. The robot will en
 * If the robot does not return to its charger: Pick it up and manually place it back on the docking station.
 * If the robot does not understand your response: Try speaking clearly and in a quiet space.
 * If the robot is taking a long time to respond: check if the is the router has a strong internet connection.
+* If the LEDs on the top of the robot are orange then it has lost its internet connection. Check if the WiFi router is on or turn the robot off and back on.
+* You may need to wait a few seconds for the robot to respond to a request. However. If the robot does not respond within a minute, generally, this means it has lost connection and will eventually display an error message asking to reconnect the robot. To reconnect the robot, make sure it’s turned on and then press the reconnect button on the display.
+
