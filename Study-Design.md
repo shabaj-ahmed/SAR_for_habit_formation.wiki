@@ -6,19 +6,19 @@ Questions asked on day 1 only: set expectations and understand the participant�
 1. Did you exercise today?
 2. How are you feeling about starting your behaviour change journey?
 3. Have you tried to change your behaviour before?
-> * Yes: What has worked well for you?
-> * No: What obstacles have prevented you from changing your behaviour?
+    * Yes: What has worked well for you?
+    * No: What obstacles have prevented you from changing your behaviour?
 4. On a scale of 1 to 10, with 1 being not at all important and 10 being very important, how important is it for you to exercise more?
-> * Why is increasing your activity level important to you?
+    * Why is increasing your activity level important to you?
 5. What is one thing you can do to make it easier to succeed in your behaviour change?
 
 Monday:
 1. Did you exercise today?
 2. What does a typical day of physical activity look like for you?
 3. On a scale of 1 to 10, with 1 being low and 10 being high, how confident are you about staying active this week?
-> *1–4: What obstacles kept you from meeting your goals?
-> * 5–8: What would help you feel even more confident?
-> * 9–10: That is excellent! What strategies worked well for you?
+    *1–4: What obstacles kept you from meeting your goals?
+    * 5–8: What would help you feel even more confident?
+    * 9–10: That is excellent! What strategies worked well for you?
 4. What’s your main focus for staying active this week?
 5. What would make you feel successful this week?
 
@@ -26,8 +26,8 @@ Tuesday: Questions focus on understanding intrinsic motivations and barriers
 1. Did you exercise today?
 2. What’s something you enjoy about being active?
 3. Was it challenging to be active today?
-> * Yes: What is one thing you can do to make it easier to be active?
-> * No: That is great! Is there anything you can do to keep it this way?
+    * Yes: What is one thing you can do to make it easier to be active?
+    * No: That is great! Is there anything you can do to keep it this way?
 4. What is keeping you motivated to stay active today?
 5. What is one thing you look forward to achieving before our next check-in?
 
@@ -52,9 +52,9 @@ Friday: highlight both successes and challenges, fostering self-reflection
 1. Did you exercise today?
 2. What has been the most rewarding part of staying active this week?
 3. On a scale of 1 to 10, with 1 being not at all important and 10 being very important, how important is it for you to exercise more?
-> * 1–4: What obstacles have prevented you from performing the behaviour?
-> * 5–8: What would help you feel even more confident?
-> * 9–10: That is excellent! What is your plan to stay on track?
+    * 1–4: What obstacles have prevented you from performing the behaviour?
+    * 5–8: What would help you feel even more confident?
+    * 9–10: That is excellent! What is your plan to stay on track?
 4. What has been the biggest challenge for you?
 5. How have you overcome challenges this week?
 6. What’s one thing that could make next week even more rewarding?
@@ -74,9 +74,9 @@ Daily habit scale measured automaticity:
 Sunday: 13 item motivation thought frequency
 1. Did you exercise today?
 2. On a scale of 1 to 10, with 1 being never and 10 being all the time. How would you rate your progress on a scale of 1 to 10?
-> * 1-4: What obstacles kept you from meeting your goals?
-> * 5-7: What can you improve next week?
-> * 8-10: Great! What strategies worked well for you?
+    * 1-4: What obstacles kept you from meeting your goals?
+    * 5-7: What can you improve next week?
+    * 8-10: Great! What strategies worked well for you?
 Thinking about staying active over the past week, for each of the questions that I will ask you, please respond with a number between 1 and 10 with 1 being never and 10 being always
 intensity
 1. Keeping in mind your activity level over the past week, on a scale between 1 and 10, with 1 being never and 10 being always. Over the past week, how often did you feel like you wanted to exercise? 
