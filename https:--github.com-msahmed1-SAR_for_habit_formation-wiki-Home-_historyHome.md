@@ -29,11 +29,17 @@ For the final implementation, a Bash script automates code updates by pulling th
 
 # Table of Contents
 ### [Requirements and Design Decisions](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Requirements-and-Design-Decisions)
+
 ### [Installation and Setup](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Installation-and-Setup)
+
 ### [User Manuel](https://github.com/msahmed1/SAR_for_habit_formation/wiki/User-Manual)
+
 ### [User Interface](https://github.com/msahmed1/SAR_for_habit_formation/wiki/User-interface)
+
 ### [Software Architecture](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Software-Architecture)
+
 ### [Understanding the Codebase](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Understanding-the-Codebase)
+
 ### [Future Work](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Future-Work)
 
 # License
