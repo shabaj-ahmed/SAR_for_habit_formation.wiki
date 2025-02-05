@@ -11,23 +11,29 @@
 # Further improvements
 
 **Enhancing the Robot's Personality & Interactions**
-* Introduce character-based interaction styles (e.g., explainer, empathizer, encourager, challenger).
+
+* Introduce character-based interaction styles (e.g., explainer, empathiser, encourager, challenger).
 * Allow participants to configure the robot’s personality and behaviour to suit their preferences. (social personalisation-read paper: Back to School – Sustaining Recurring Child-Robot Educational Interactions After a Long Break)
 * To improve engagement, personalise responses by integrating a Large Language Model. The robot can summarise the previous interaction before starting the new interaction, and it can close with a reflection of the current interaction.
 
 **Moving Toward a Fully Speech-Based Interaction**
+
 Remove the touch screen and focus on a purely speech-based interaction; the touch screen seems to be too distracting and takes attention away from the robot. The decision to use a touch screen was motivated by the need for transparency and to display the text that the robot said.
 * Enhance speech clarity by generating a custom voice and playing the WAV file through the vector SDK.
 * For transparency, host a webpage on the Raspberry Pi to allow users to access their interaction data.
 
 **Expand choice of behaviours**
-Due to the limited time and resources, we specified that participants should focus on forming an exercise-related behaviour. As an improvement to the study it is advisable to allow the participant the freedom to choose what behaviour they want to form.
+
+Due to the limited time and resources, we specified that participants should focus on forming an exercise-related behaviour. As an improvement to the study, it is advisable to allow the participants the freedom to choose what behaviour they want to develop.
 
 **Backchanneling and feedback**
+
 Sentiment analysis of the responses to mimic the participant's emotion
 
 **Robot engagement**
-The Vector SDK enables face tracking but this behaviour would block accepting new requests until a face was first found. As a result, it was not implemented. However, video from the vector can be steamed, and steering commands can be sent to maintain eye contact with participants.
+
+The Vector SDK enables face tracking, but this behaviour would block the acceptance of new requests until a face was first found. As a result, it was not implemented. However, video from the vector can be steamed, and steering commands can be sent to maintain eye contact with participants.
 
 **Increasing System Stability & Fault Tolerance**
+
 Docker can be used to restart a service in case it crashes, therefore increasing the fault tolerance. In our case, the system was stable enough to run without needing containerisation.
