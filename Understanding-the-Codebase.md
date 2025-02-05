@@ -77,40 +77,86 @@ This service interfaces with the Anki Vector SDK and provides high-level robot f
 
 ## Speech recognition
 
-This service connects to the microphone and processes the speech into text using Google Cloud Speech-to-text recognition. As soon as the first question is asked, it waits 15 seconds for the participant to start talking. Once the participants start to give their response, it will wait for 3 seconds of silence to signify the end of the participant's response. The responses collected can be for either open or closed ended questions. For closed-ended questions, the speech service can distinguish between a numeric number for responses like ret style or between a yes and no.
+This service processes speech into text using Google Cloud Speech-to-Text.
 
+Response Handling
+1. Waits up to 15 seconds for the participant to start speaking.
+1. Records speech until 3 seconds of silence is detected.
+1. Classifies responses:
+    * Closed-ended questions: Detects numbers (e.g., Likert scale) or "yes/no" responses.
+    * Open-ended questions: Captures full responses.
 
 ## State management
 
-The state machine uses a hybrid architecture consisting of a reactive and deliberate layer. The reactive layer uses the subsumption design architecture, and the deliberate layer uses both a behaviour tree and a finite state machine to manage complex hierarchical and stateful behaviours. Both architectures are used to provide a flexible and capable control system.
+The state machine uses a hybrid architecture consisting of:
+* Reactive Layer → Handles real-time reactions (subsumption architecture).
+* Deliberate Layer → Handles structured decisions using:
+    * Finite State Machine (FSM)
+    * Behavior Tree (BT)
 
-The Reactive Layer immediately responds to critical conditions and can influence the high-level FSM to manage the overall state of the robot. The High-Level FSM determines which behaviours should be active based on the robot's overarching state and signals from the reactive layer. Behavior Trees execute specific behaviours and operate under the FSM's high-level state. This architecture ensures the capability for concurrent, complex behaviours while providing a clear, high-level state representation. It also ensures that safety and reactive behaviours are promptly executed. This structured approach facilitates manageability, scalability, and safety in the robot.
 
-The state machines have been coded to be event-driven and, therefore, non-blocking. On each update, the BehaviourBranch would update its orchestrator, which in turn commands the services. The control flow within the orchestrator is defined as steps to ensure the execution of complex behaviour is traceable. Each branch in the behaviour tree is defined with the services as leaf nodes; it needs to execute its behaviour. When switching from one branch to another, the services are deconstructed before being initialised to the new branch behaviour.
+### Execution Flow
 
+1. The **reactive layer** detects critical conditions that influence the FSM.
+2. **FSM** determines the overall state.
+3. **Behavior Tree** executes structured sequences.
+
+Implementation Details
+* Event-driven & non-blocking.
+* Complex behaviours that are managed by the BT have an orchestrator that clearly defines the sequence of events to complete the behaviour.
+* Behaviour Branches define which services are active.
+* Services are torn down before initialising for a new behaviour branch.
+
+This structured approach ensures scalability, manageability, and fault management.
 
 ## User interface
 
-The user interface is a web app written with Flask and is designed to simulate a touch application. The UI consists of four main pages: home, check-in, history, and settings. Communication between the Python code and the HTML is done through web sockets as well as AJAX to respond to user click events, allowing the UI to respond dynamically to user and backend requests.
+The UI is a Flask-based web app designed to simulate a touch interface.
+It consists of four pages:
+
+1. Home
+2. Check-in
+3. History
+4. Settings
+
+### Communication
+* WebSockets: Handles real-time updates from the backend.
+* AJAX: Handles user click events.
+This ensures a responsive UI that updates based on both user interactions and backend events.
 
 ## Share libraries
 
-shared_libraries hold modules containing functions, classes, or variables used across multiple services
-* MQTT config. It should include all the available topics
-* custom_logging.py could establish a logging setup to be used throughout all services.
+The shared_libraries module contains reusable components:
 
+* MQTT Config: This is the parent class that defines shared messaging functions
+* event_dispacher: This is used for communication between Python scripts in a service, where messages dispatched are processed sequentially
+* custom_logging.py: Establishes a consistent logging setup across the app
 
 ## Configuration
 
-The configuration contains the environmental value as well as personalised participant setup information.
-* In the .env file, the API keys and hardware-specific and software-specific environment variables are stored.
-* The initial_configurations.py is a class that stores the configurations that have been set up for a specific user, personalising the setup for a particular user.
+Stores environmental values and participant-specific settings.
+
+### Environment Variables (.env file)
+* API Keys
+* Hardware & Software configurations.
+
+### User-Specific Configuration
+* initial_configurations.py stores user-specific personalized settings.
 
 # Errors and warnings
 
-The only critical error that will cause a dialogue box to appear on the screen is a loss of connection to the robot error. When this occurs, the dialogue box will show up with a prompt to ask the participant to check the robot is powered on and the network is connected and allow the option to press re-connect to manually attempt to connect to the robot again after the issue has been resolved.
+The only critical error that triggers a dialogue box is a robot connection failure.
 
-When an error occurs the FSM to an error state to ensure all services are paused and that requests are not accepted until the error is resolved. If possible, all services cancel the current execution. If the check-in has started already, then it restarts from the last question it asked when the error is resolved.
+## Error Handling Flow
+1. The FSM enters an error state, pausing all services.
+2. If possible, services cancel the current execution.
+3. A dialogue box appears, instructing the participant to:
+    * Check the robot's power & network.
+    * Manually attempt reconnection via the UI.
+4. If an error occurs during check-in, the system:
+    * Pauses and waits for resolution.
+    * Resumes from the last asked question upon recovery.
 
 # Feedback 
-During the first load, and before the check-in has started. There is a loading indicator showing what what checks are currently being performed, so the user knows what background process is happening.
+During initial setup and before check-in starts, a loading indicator shows real-time system status to inform users about ongoing background processes.
+
