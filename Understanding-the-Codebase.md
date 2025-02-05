@@ -29,41 +29,50 @@ Stores research-related data for later analysis.
 #### Study meta
 
 Tracks study-wide metrics.
-
 |    id    | number_of_interactions_in_a_day | number_of_robot_crashes | number_of_network_failures | number_of_network_failures | reminder_message |
 | -------- | ------------------------------- | ----------------------- | ------------------------- | -------------------------- | ---------------- |
 
 
 #### Check-In meta database
 
+Stores metadata related to check-in sessions.
 |    id    | checkin_time | checkin_duration |
 | -------- | ------------ | ---------------- |
 
 
 #### Check-In database
 
+Stores responses for each time the participant checks in
 |    id    | question | response |
 | -------- | -------- | -------- |
 
 
 ## Peripherals
 
-This service monitors and controls the devices connected to the computer. The two devices connected are the WiFi router and the LCD touchscreen. The service will monitor the network connection status and the internet speed. For the touch screen, it will turn off the backlight after ten seconds of inactivity.
+Manages external devices connected to the system:
+
+* WiFi Router: Monitors connection status and internet speed.
+* LCD Touchscreen: Turns off the backlight after 10 seconds of inactivity.
 
 ## Reminder
 
-This service contains time-triggered behaviour. One of the daily interactions is a reminder that the robot leaves its docking station to encourage the user to perform their chosen behaviour. The reminder service triggers the reminder to start only if no other behaviour is running and it's past the time the reminder should have been sent.
+This service handles time-triggered reminders to encourage users to perform their chosen behaviour. The reminder only triggers if:
+* No other behaviour is currently running.
+* The reminder is overdue.
 
 
 ## Robot control
 
-The service isolates the Anki Vector SDK and exposes specific behaviours:
-* Test to speech
-* Drive off the charger
-* Drive back onto the charger
-* Animations are for happy, sad, greeting, backchanneling, and celebration.
+This service interfaces with the Anki Vector SDK and provides high-level robot functions:
 
-The robot control service also manages the connection to the robot and attempts an automatic reconnect in the event the connection to the robot is lost. It periodically checks if the robot is connected and attempts a reconnect if it is not or throws an error if the robot cant be reconnected.
+* Text-to-Speech
+* Movement: Drive off/on the charger.
+* Animations: Happy, sad, greeting, backchanneling, celebration.
+
+#### Connection Management
+* Checks robot connection periodically.
+* Attempts automatic reconnection if disconnected.
+* If reconnection fails, an error is raised.
 
 
 ## Speech recognition
