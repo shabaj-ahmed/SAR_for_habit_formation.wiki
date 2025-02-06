@@ -92,14 +92,14 @@ The state machine uses a hybrid architecture consisting of:
 * Reactive Layer → Handles real-time reactions (subsumption architecture).
 * Deliberate Layer → Handles structured decisions using:
     * Finite State Machine (FSM)
-    * Behavior Tree (BT)
+    * Behaviour Tree (BT)
 
 
 ### Execution Flow
 
 1. The **reactive layer** detects critical conditions that influence the FSM.
 2. **FSM** determines the overall state.
-3. **Behavior Tree** executes structured sequences.
+3. **Behaviour Tree** executes structured sequences.
 
 Implementation Details
 * Event-driven & non-blocking.
@@ -141,7 +141,7 @@ Stores environmental values and participant-specific settings.
 * Hardware & Software configurations.
 
 ### User-Specific Configuration
-* initial_configurations.py stores user-specific personalized settings.
+* initial_configurations.py stores user-specific personalised settings.
 
 # Errors and warnings
 
