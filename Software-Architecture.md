@@ -40,22 +40,14 @@ The system follows an event-driven communication model, enabling the robot to pr
 Each state transition implements setup and cleanup actions to manage transitions safely.
 
 
-### Messaging Interaction Patterns
+### Communication
+
+MQTT facilitates service-to-service communication, the messaging patterns used in this project were:
 
 * Request-Response: Wait for a response before proceeding, e.g. service commands.
 * Fire and Forget: Send a message without waiting for an acknowledgement, e.g. service heartbeat.
 
-### Between-Service Communication
-
-MQTT facilitates service-to-service communication, ensuring:
-
-* Selective activation: Behaviour trees start/stop required services.
-* Acknowledgement-based state control: Services confirm activation before proceeding.
-
-
-### Within-Service Communication
-
-Python queues manage intra-service communication to reduce MQTT load. Functions are registered to the event handler with an event_name. Data dispatched to an event_name are processed synchronously (FIFO message processing), leading to predictable performance.
+Python queues were used to manage intra-service communication to decouple the communication layer from the main code. Allowing the possibility to update the code in the future. For the event handler, functions were registered with an event_name. Data dispatched to an event_name are processed synchronously (FIFO message processing), leading to predictable performance.
 
 # Conclusion
 
