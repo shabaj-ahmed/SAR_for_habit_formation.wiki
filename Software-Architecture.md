@@ -1,11 +1,11 @@
 This project follows a microservice architecture where each service operates statelessly by storing configurations and states in a centralised database. MQTT is used as a message broker to handle inter-service communication.
 
-The robot's behaviour is governed by a three-layered control system:
-1. High-Level Finite State Machine (FSM) – Manages primary system states.
-2. Behaviour Tree (BT) – Orchestrates complex behaviours.
-3. Reactive Layer – Handles immediate responses to environmental stimuli.
+The robot's behaviour is governed by a two-layered control system:
 
-This architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness.
+1. Reactive Layer – Handles immediate responses to environmental stimuli.
+2. Deliberate layer - made up of a Finite State Machine (FSM) to manage primary system states and a Behaviour Tree (BT) to orchestrate complex behaviours
+
+This event-based architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness.
 
 
 ## Advantages of This Approach
