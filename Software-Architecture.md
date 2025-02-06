@@ -55,12 +55,7 @@ MQTT facilitates service-to-service communication, ensuring:
 
 ### Within-Service Communication
 
-To reduce MQTT load, Python queues manage intra-service communication, ensuring:
-
-* Simplicity: Avoids MQTT overhead for internal operations.
-* Responsiveness: Real-time event propagation within services.
-* Synchronised: FIFO message processing leading to predictable performance
-
+Python queues manage intra-service communication to reduce MQTT load. Functions are registered to the event handler with an event_name. Data dispatched to an event_name are processed synchronously (FIFO message processing), leading to predictable performance.
 
 # Conclusion
 
