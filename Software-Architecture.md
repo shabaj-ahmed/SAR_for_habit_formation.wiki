@@ -40,7 +40,7 @@ The system follows an event-driven communication model, enabling the robot to pr
 Each state transition implements setup and cleanup actions to manage transitions safely.
 
 
-### Communication
+## Communication
 
 MQTT facilitates service-to-service communication, the messaging patterns used in this project were:
 
