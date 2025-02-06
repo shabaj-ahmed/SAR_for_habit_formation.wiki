@@ -130,7 +130,7 @@ The shared_libraries module contains reusable components:
 
 * MQTT Config: This is the parent class that defines shared messaging functions
 * event_dispacher: This is used for communication between Python scripts in a service, where messages dispatched are processed sequentially
-* custom_logging.py: Establishes a consistent logging setup across the app
+* custom_logging.py: While the application is running it continuously updates the log file in each service. This is useful for later debugging if the user mentions there was an issue with the system during deployment.
 
 ## Configuration
 
