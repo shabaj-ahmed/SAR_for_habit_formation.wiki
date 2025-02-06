@@ -2,7 +2,7 @@ This project follows a microservice architecture where each service operates sta
 
 The robot's behaviour is governed by a three-layered control system:
 1. High-Level Finite State Machine (FSM) – Manages primary system states.
-2. Behavior Tree (BT) – Orchestrates complex behaviours.
+2. Behaviour Tree (BT) – Orchestrates complex behaviours.
 3. Reactive Layer – Handles immediate responses to environmental stimuli.
 
 This architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness.
