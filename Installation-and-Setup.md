@@ -22,8 +22,8 @@ Before running the project, ensure you have:
 - Debian Bookworm installed on your Raspberry Pi 5.
 - Ensure that the [Vector robot authentication](#authenticate-the-vector-robot) certificate is located in the ~/.anki_vector directory and the sdk_config.ini is configured correctly.
 - Create a .env file in the /configuration directory using the example.env as a template
-- This project uses Google Cloud for Speech-to-Text (STT) recognition. We found its accuracy to be much better than local STT. To use this project as it is you will need to sign up for Google Cloud and create a project with speech-to-text. Retrieve the JSON API key and create the directory ~/.google-cloud to store it in. Add the file path to the Google API key to .env file.
-- Add the remaining hardware configuration properties to the .env file such as network name, location of brightness file and microphone index.
+- This project uses Google Cloud for Speech-to-Text (STT) recognition. We found its accuracy to be much better than that of local STT. To use this project as it is you will need to sign up for Google Cloud and create a project with speech-to-text. Retrieve the JSON API key and create the directory ~/.google-cloud to store it in. Add the file path to the Google API key to the .env file.
+- Add the remaining hardware configuration properties to the .env file, such as network name, location of brightness file and microphone index.
 
 
 ## Run Installation Script
@@ -36,10 +36,10 @@ set up the project in the following location:
 ~/Documents/hri_study
 ```
 
-Or you will have to modify the bash script
+Or you will have to modify the bash script.
 
 2. clone the repository here using
-Open a terminal and navigate to the hri_study directory and clone this repository
+Open a terminal, navigate to the hri_study directory, and clone this repository.
 
 ```
 cd ~/Documents/hri_study
@@ -63,14 +63,14 @@ This script will:
 - Update the Vector SDK Library by updating the Protobuf files and parching broken code
 - Launch all services
 
-If successful a chromium window should open in full-screen
+If successful, a chromium window should open in full-screen
 
 
 # Authenticate the vector robot
 
-To connect a Vector robot using the Python SDK you need to have the same authentication certificate as the Vecot for it to accept your request. If this program is being run in the same computer Wire Pod has been installed then no other changes need to be made. Otherwise, you will need to copy the configuration file that was generated into the /home/.anki_vector/ file.
+To connect a Vector robot using the Python SDK, you need to have the same authentication certificate as the Vecot to accept your request. If this program is being run on the same computer Wire Pod has been installed, then no other changes need to be made. Otherwise, you will need to copy the configuration file that was generated into the /home/.anki_vector/ file.
 
-The following steps have been used to authenticate a vector robot on a Raspberry Pi 5 running Debian version: 12 (bookworm). Ensure you have a WiFi network with internet access that allows devices on the same network to communicate with each other. A university Eduroam network will not work for this. You will then need to install and set up [Wire Pod](https://github.com/kercre123/wire-pod?tab=readme-ov-file), an open-source server for activating the vector robot. For ease of setup here are the distilled instructions:
+The following steps have been used to authenticate a vector robot on a Raspberry Pi 5 running Debian version: 12 (bookworm). Ensure you have a WiFi network with internet access that allows devices on the same network to communicate with each other. A university Eduroam network will not work for this. You will then need to install and set up [Wire Pod](https://github.com/kercre123/wire-pod?tab=readme-ov-file), an open-source server for activating the vector robot. For ease of setup, here are the distilled instructions:
 
 1. Install and start WirePod
 Open the terminal on the Pi and run the following:
@@ -83,7 +83,7 @@ sudo STT=vosk ./setup.sh
 sudo ./chipper/start.sh
 ```
 
-Once it has completed installing, in the terminal you should see something similar to:
+Once it has completed installing, in the terminal, you should see something similar to:
 
 ```
 Initializing variables
@@ -98,28 +98,28 @@ Starting server at port 80 for connCheck
 Configuration page: http://192.168.1.221:8080
 ```
 
-Open a browser and head to the **Configuration page**. In the example above this is http://192.168.1.221:8080.
+Open a browser and head to the **Configuration page**. In the example above, this is http://192.168.1.221:8080.
 
 2. Update the Vector firmware and Activate it
 
-Press and hold the Vecrots power button for 15 seconds until you see a white LED and then release. Now open an incognito browser and head to https://wpsetup.keriganc.com/
+Press and hold the Vecrots power button for 15 seconds until you see a white LED, and then release. Now open an incognito browser and head to https://wpsetup.keriganc.com/
 
 Follow the instructions on the webpage to connect to the vector, you may have to attempt the connection a few times before it works.
 
 Once the vector has updated you will be presented with an **Activate** button, ensure that WirePod is still running before clicking it.
 
-Once the vector is activated you can close WirePod.
+Once the vector is activated, you can close WirePod.
 
 3. Update the .env file
 
-Copy the serial number, located underneath the Vector Robot into the .evn file.
+Copy the serial number, located underneath the Vector Robot, into the .evn file.
 
 
 # Authenticate the vector robot
 
-To connect a Vector robot using the Python SDK you need to have the same authentication certificate as the Vecot for it to accept your request. If this program is being run in the same computer Wire Pod has been installed then no other changes need to be made. Otherwise, you will need to copy the configuration file that was generated into the /home/.anki_vector/ file.
+To connect a Vector robot using the Python SDK, you need to have the same authentication certificate as the Vecot to accept your request. If this program is being run on the same computer Wire Pod has been installed, then no other changes need to be made. Otherwise, you will need to copy the configuration file that was generated into the /home/.anki_vector/ file.
 
-The following steps have been used to authenticate a vector robot on a Raspberry Pi 5 running Debian version: 12 (bookworm). Ensure you have a WiFi network with internet access that allows devices on the same network to communicate with each other. A university Eduroam network will not work for this. You will then need to install and set up [Wire Pod](https://github.com/kercre123/wire-pod?tab=readme-ov-file), an open-source server for activating the vector robot. For ease of setup here are the distilled instructions:
+The following steps have been used to authenticate a vector robot on a Raspberry Pi 5 running Debian version: 12 (bookworm). Ensure you have a WiFi network with internet access that allows devices on the same network to communicate with each other. A university Eduroam network will not work for this. You will then need to install and set up [Wire Pod](https://github.com/kercre123/wire-pod?tab=readme-ov-file), an open-source server for activating the vector robot. For ease of setup, here are the distilled instructions:
 
 1. Install and start WirePod
 Open the terminal on the Pi and run the following:
@@ -132,7 +132,7 @@ sudo STT=vosk ./setup.sh
 sudo ./chipper/start.sh
 ```
 
-Once it has completed installing, in the terminal you should see something similar to:
+Once it has completed installing, in the terminal, you should see something similar to:
 
 ```
 Initializing variables
@@ -147,11 +147,11 @@ Starting server at port 80 for connCheck
 Configuration page: http://192.168.1.221:8080
 ```
 
-Open a browser and head to the **Configuration page**. In the example above this is http://192.168.1.221:8080.
+Open a browser and head to the **Configuration page**. In the example above, this is http://192.168.1.221:8080.
 
 2. Update the Vector firmware and Activate it
 
-Press and hold the Vecrots power button for 15 seconds until you see a white LED and then release. Now open an incognito browser and head to https://wpsetup.keriganc.com/
+Press and hold the Vecrots power button for 15 seconds until you see a white LED, and then release. Now open an incognito browser and head to https://wpsetup.keriganc.com/
 
 Follow the instructions on the webpage to connect to the vector, you may have to attempt the connection a few times before it works.
 
@@ -171,13 +171,13 @@ $ pip3 install -r requirements.txt
 
 Be aware that depending on the operating system being used, you may need to install specific versions of these libraries and their system-specific dependencies manually; this may be a tedious process for you.
 
-## Install Google Cloud speech
-Create a google cloud account, and, in your project, add the speech-to-text service. In the service, generate a JSON credentials file and export the path GOOGLE_APPLICATION_CREDENTIALS.
+## Install Google Cloud Speech
+Create a Google Cloud account, and, in your project, add the speech-to-text service. In the service, generate a JSON credentials file and export the path GOOGLE_APPLICATION_CREDENTIALS.
 
 ## Updating proto buff for vector library
 Unfortunately, the installation of the vector SDK is not straightforward. The Vector library user is on proto buff version 3.19.0; however, many of the other libraries in this project use a newer version, 5.29.0, of proto buf. As a result, the andki_vector library needs to be updated with the proto files generated with the latest version of proto buff to allow it to work with other modern libraries.
 
-On a Mac, this was done by downloading protobuf using Brew, then downloading the vector SDK source files from Git Hub. Navigating to the anki_vector/messaging folder and then using the terminal command below to generate the new py2 files. Be aware that I had to download the Google APIs source code from GitHub as the command below is needed to generate the .proto files.
+This was done on a Mac by downloading protobuf using Brew and then downloading the vector SDK source files from Git Hub. Navigate to the anki_vector/messaging folder and then use the terminal command below to generate the new py2 files. Be aware that I had to download the Google API source code from GitHub, as the command below is needed to generate the .proto files.
 
 $ `protoc --proto_path=/path/to/vector-python-sdk-master \
        --proto_path=/path/to/googleapis \
@@ -193,16 +193,16 @@ $ `protoc --proto_path=/path/to/vector-python-sdk-master \
        /path/to/vector-python-sdk-master/anki_vector/messaging/settings.proto \
        /path/to/vector-python-sdk-master/anki_vector/messaging/shared.proto`
 
-I then copied all these files into the anki_vector/messages folder in the site packages of the Python environment in which I am running the project.
+I then copied all these files into the anki_vector/messages folder in the site-packages of the Python environment in which I am running the project.
 
 If you get an error from the library that one of the imports is not installed, it is. Then most likely, you have a missing dependency. Create a Python project with the imports that are creating the error and run it. This should help identify the missing dependencies.
 
-Additionally, I have had to make a lot of small patches in the anki_vector library to get it to work on Mac and then again to get it to work on the Raspberry Pi.
+Additionally, I have had to make a lot of small patches in the anki_vector library to get it to work on Mac and then again to get it to work on Raspberry Pi.
 
 ### Patches
 
 For example, the loop argument is being passed to asyncio.Event() is in the anki_vector/events.py and anki_vector/connection.py files. You will need to remove the loop parameter from both files.
-And to run the flask app example in the vector SDK, I had to modify the anki_vector SDK code to use the newer textbox method instead of text size
+To run the flask app example in the vector SDK, I had to modify the anki_vector SDK code to use the newer textbox method instead of text size
 
 
 ## Install system dependencies
