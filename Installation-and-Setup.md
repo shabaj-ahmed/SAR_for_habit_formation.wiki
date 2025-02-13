@@ -155,29 +155,29 @@ Press and hold the Vecrots power button for 15 seconds until you see a white LED
 
 Follow the instructions on the webpage to connect to the vector, you may have to attempt the connection a few times before it works.
 
-Once the vector has updated you will be presented with an **Activate** button, ensure that WirePod is still running before clicking it.
+Once the vector has updated, you will be presented with an **Activate** button; ensure that WirePod is still running before clicking it.
 
-Once the vector is activated you can close WirePod.
+Once the vector is activated, you can close WirePod.
 
 3. Update the .env file
 
-Copy the serial number, located underneath the Vector Robot into the .evn file.
+Copy the serial number, located underneath the Vector Robot, into the .evn file.
 
 
 ## Install libraries and dependencies
 
-Runnint the following command may install most of the requird libraries. However, this may not install correctly if there are some dependencies missing.
+Running the following command may install most of the required libraries. However, this may not install correctly if some dependencies are missing.
 $ pip3 install -r requirements.txt
 
-Be aware that depending on the operating system being used you may need to install specfic versions of these libraries and their system specific dependencies manually, this may be a tedious process for you.
+Be aware that depending on the operating system being used, you may need to install specific versions of these libraries and their system-specific dependencies manually; this may be a tedious process for you.
 
-## Install google cloud speech
-Careate a google cloud account and in your project add the speech to text service. In the service generate a JSON credentials file and export the path GOOGLE_APPLICATION_CREDENTIALS.
+## Install Google Cloud speech
+Create a google cloud account, and, in your project, add the speech-to-text service. In the service, generate a JSON credentials file and export the path GOOGLE_APPLICATION_CREDENTIALS.
 
 ## Updating proto buff for vector library
-Unfortunately the installation of the vector SDK is not strate forward. The vactor library user on proto buff version 3.19.0 however many of the other libraries in this project uses a newer version 5.29.0 of proto buf. As a result, the andki_vector library needs to be udated with the proto files generated with the latest version of proto buff to allow it wo work with other modern libraries.
+Unfortunately, the installation of the vector SDK is not straightforward. The Vector library user is on proto buff version 3.19.0; however, many of the other libraries in this project use a newer version, 5.29.0, of proto buf. As a result, the andki_vector library needs to be updated with the proto files generated with the latest version of proto buff to allow it to work with other modern libraries.
 
-On a mac, this was done by downloading protobuf using brew, then downloading the vector sdk source files from github. Navigating to the anki_vector/messaging folder and then using the terminal command bellow to generate the new py2 files. Be aware I had to download the googleapis source code from github as the command below needed it to generate the .proto files.
+On a Mac, this was done by downloading protobuf using Brew, then downloading the vector SDK source files from Git Hub. Navigating to the anki_vector/messaging folder and then using the terminal command below to generate the new py2 files. Be aware that I had to download the Google APIs source code from GitHub as the command below is needed to generate the .proto files.
 
 $ `protoc --proto_path=/path/to/vector-python-sdk-master \
        --proto_path=/path/to/googleapis \
@@ -193,41 +193,31 @@ $ `protoc --proto_path=/path/to/vector-python-sdk-master \
        /path/to/vector-python-sdk-master/anki_vector/messaging/settings.proto \
        /path/to/vector-python-sdk-master/anki_vector/messaging/shared.proto`
 
-I then copied all these files into the anki_vector/messages folder in the site-packages of the python environment I am running the project in.
+I then copied all these files into the anki_vector/messages folder in the site packages of the Python environment in which I am running the project.
 
-If you get an error from the library that one of the imports is not installed but it is. Then most likey you have a missing dependency. Create a python project with the imports that are creating the error and run it. This should help identify the missing dependencies.
+If you get an error from the library that one of the imports is not installed, it is. Then most likely, you have a missing dependency. Create a Python project with the imports that are creating the error and run it. This should help identify the missing dependencies.
 
-Additionally I have had to make a lot of small patches in the anki_vector library to get it to work on mac and then again to get it to work on the raspberry pi.
+Additionally, I have had to make a lot of small patches in the anki_vector library to get it to work on Mac and then again to get it to work on the Raspberry Pi.
 
 ### Patches
 
-For example, loop argument is being passed to asyncio.Event() in the anki_vector/events.py and anki_vector/connection.py file. You will need to remove the loop parameter from both files.
-And to run the flask app example in the vector SDK I had to modify the anki_vector SDK code to use the newer textbbox method instead of textsize
+For example, the loop argument is being passed to asyncio.Event() is in the anki_vector/events.py and anki_vector/connection.py files. You will need to remove the loop parameter from both files.
+And to run the flask app example in the vector SDK, I had to modify the anki_vector SDK code to use the newer textbox method instead of text size
 
 
 ## Install system dependencies
 
-Some system dependencies may need to be installed manually. For example to pip install pyaudio you need to first instally the portaudio19-dev system package using
+Some system dependencies may need to be installed manually. For example, to pip install pyaudio, you need to first install the portaudio19-dev system package using.
 
 $ sudo apt-get install partaudio19-dev
 
-# final set up step
-For this study we used the raspberry pi  touch display 2. In your case you will have to change the part to the brightness file to allow the screen to be dimmed.
-
-Additionally, you will have to ensure that the USB microphone is connected. Type the following in the terminal:
-
-$ arecord -l
-
-This will list all the input devices, for example
-
-card 3: Device [USB PnP Sound Device], device 0: USB Audio [USB Audio]
-
-In the speech recognition service you will have to replece the input device index with the the card it is connected to, in the example above the input device index is 3.
+# Final set-up step
+For this study, we used the Raspberry Pi Touch display and Raspberry Pi Touch display 2. In your case, you will have to change the part to the brightness file to allow the screen to be dimmed.
 
 
 # Auto start script
 
-We tried a few different methods to automatically start the program on the raspberry pi. The most reliable was to use use _systemd_ with a delay to ensure the desktop enviroment is ready before the scrip runs. This is to ensure that the browser launches on start-up which will only happen after the desktop enviroment has finished loading.
+We tried a few different methods to start the program on the Raspberry Pi automatically. The most reliable was to use use _systemd_ with a delay to ensure the desktop environment is ready before the script runs. This is to ensure that the browser launches on start-up, which will only happen after the desktop environment has finished loading.
 
 1. Create a systemd service file
 ```
@@ -257,7 +247,7 @@ StandardError=append:/home/pi/logs/systemd_autostart.log
 [Install]
 WantedBy=multi-user.target
 ```
-This will run the bash.sh 2 seconds after the desktop enviroment has loaded
+This will run the bash.sh 2 seconds after the desktop environment has loaded.
 
 3. Create a log directory to store the output
 ```
