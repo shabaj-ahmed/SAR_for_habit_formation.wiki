@@ -2,10 +2,10 @@ This project adopts a microservice architecture, where each service is designed 
 
 Figure 1 presents an overview of the system architecture, including all active services and the MQTT topics used for communication. This diagram serves to illustrate how loosely coupled services interact to create a cohesive robot behaviour control system.
 
-<figure>
-  <img src="https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg" width="300" />
-  <figcaption><em>Figure 1: Robot coach prompting a goal.</em></figcaption>
-</figure>
+<p align="center">
+  <img src="https://github.com/msahmed1/SAR_for_habit_formation/raw/master/documentation/final_setup.jpg" width="300" />
+</p>
+<p align="center"><em>Figure 1: Robot coach prompting a goal.</em></p>
 
 
 The robot's behaviour is governed by a two-layered control system:
