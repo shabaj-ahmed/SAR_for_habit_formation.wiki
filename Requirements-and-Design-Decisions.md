@@ -16,7 +16,9 @@ Utilising the results from our focus groups, we have condensed the analysis of t
 - **Support for autonomy and personal growth**: The robot must allow clients to set their own health goals and select preferred methods for achieving these goals, thereby supporting their autonomy and promoting personal growth.
 - **Ethical data handling**: The robot must ensure that all personal data collected during interactions is securely stored and handled in compliance with legal regulations.
 
-![Final study setup showing how the complete setup with the touchscreen placed behind the robot](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg)
+<img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/robot_interaction.png" width="400"/>
+
+
 # Choce of robot
 
 Technical requirements for a social robot,
