@@ -1,6 +1,8 @@
 During this study, you will be practising a healthy behaviour. The robot will encourage and ask you questions to help you reflect on why this behaviour is important to you.
 
-![Final study setup showing how the complete setup with the touchscreen placed behind the robot](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/final_setup.jpg)
+<p align="center">
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/hardware_setup.png" width="500" />
+</p>
 
 ## Enviroment
 
