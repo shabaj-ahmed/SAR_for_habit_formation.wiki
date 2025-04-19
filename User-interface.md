@@ -35,7 +35,8 @@ The settings page provided controls for modifying aspects of the study configura
 # Error handling
 
 Given the long-term nature of the study, robust error management was essential. In the event of a fatal error, an error screen was displayed to inform the participant of the issue. This screen included a description of the error to support debugging and maintain system transparency (Figure 5).
- 
-| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/connection_error.png" width="600"/> |
-|:--:|
-| *Figure 5: Connection error message.* |
+
+<p align="center">
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/connection_error.png" width="300" />
+</p>
+<p align="center"><em>Figure 5: Connection error message.</em></p>
