@@ -21,3 +21,5 @@ The study comprised four phases:
   <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/experiment_procedure.png" width="300"/>
 </p>
 <p align="center"><em>Figure 1: Visual representation of the study procedure. Participants completed onboarding and priming sessions before being randomly assigned to either the robot-assisted or screen-only condition for the 21-day study period. The two conditions converged again for the final post-study interview and questionnaires.</em></p>
+
+# Further details on study design can be found in the paper published at _TBD._
