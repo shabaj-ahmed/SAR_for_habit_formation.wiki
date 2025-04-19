@@ -18,7 +18,7 @@ Utilising the results from our focus groups, we have condensed the analysis of t
 
 # Hardware Selection
 
-To support autonomous, real-world deployment in participants' homes, the system was built using off-the-shelf components for reliable performance and consistent operation over a 21-day study period. The setup consisted of the following six main components: a Vector 2.0 robot, a Raspberry Pi 5, a portable 4G Wi-Fi router, an external USB microphone, an external USB speaker, and a 5-inch touchscreen LCD. Figure 1 illustrates the component integration with Figure Figure 2 showing how participants where requested to position the hardware.
+To support autonomous, real-world deployment in participants' homes, the system was built using off-the-shelf components for reliable performance and consistent operation over a 21-day study period. The setup consisted of the following six main components: a Vector 2.0 robot, a Raspberry Pi 5, a portable 4G Wi-Fi router, an external USB microphone, an external USB speaker, and a 5-inch touchscreen LCD. Figure 1 illustrates the component integration, with Figure 2 showing how participants where requested to position the hardware.
 
 <p align="center">
   <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/hardware_setup.png" width="600" />
