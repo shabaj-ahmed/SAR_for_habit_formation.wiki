@@ -18,6 +18,11 @@ displays the participant's implementation intention, along with the time of the 
   </tr>
 </table>
 
+| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/home.png) | ![B](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/menu.png) |
+|:--:|:--:|
+| *Figure 1: Home Screen.* | *Figure 1: Menu Screen.* |
+
+
 
 ## Check-In
 
