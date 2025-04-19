@@ -20,7 +20,7 @@ To start a check-in, a user must first navigate to the check-in page. A green â€
 ## History
 The history page allowed participants to view their check-in activity over time. This screen displays the days on which the participant had completed a check-in, providing an overview of adherence to the intervention and the data collected (Figure 3).
 
-| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/history.png) |
+| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/history.png" width="600"/> |
 |:--:|
 | *Figure 3: History screen.* |
 
@@ -35,7 +35,7 @@ The settings page provided controls for modifying aspects of the study configura
 # Error handling
 
 Given the long-term nature of the study, robust error management was essential. In the event of a fatal error, an error screen was displayed to inform the participant of the issue. This screen included a description of the error to support debugging and maintain system transparency (Figure 5).
-
-| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/connection_error.png) |
+ 
+| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/connection_error.png" width="600"/> |
 |:--:|
 | *Figure 5: Connection error message.* |
