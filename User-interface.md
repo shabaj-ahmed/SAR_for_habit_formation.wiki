@@ -13,7 +13,7 @@ displays the participant's implementation intention, along with the time of the 
 
 To start a check-in, a user must first navigate to the check-in page. A green “Start Check-In” button initiated the dialogue (Figure 2.A). The check-in interface resembled a messaging application, displaying both the robot’s questions and the participant’s previous responses in a scrollable chat-like format (Figure 2.B). This design helped participants stay oriented during the conversation and review what had already been discussed. Upon completion, participants could choose to save or redo their responses. If no action was taken within 20 seconds, the check-in was saved automatically.
 
-| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/check_in.png" width="300"/> | <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/conversation_history.png" width="300"/> |
+| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/check_in.png" width="600"/> | <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/conversation_history.png" width="600"/> |
 |:--:|:--:|
 | *Figure 2.A: Check-in screen.* | *Figure 2.B: Conversation history.* |
 
