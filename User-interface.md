@@ -20,21 +20,22 @@ To start a check-in, a user must first navigate to the check-in page. A green â€
 ## History
 The history page allowed participants to view their check-in activity over time. This screen displays the days on which the participant had completed a check-in, providing an overview of adherence to the intervention and the data collected (Figure 3).
 
-![Print screen of the history page showing the dates of the previous checkin](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/history.png)
-
 | ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/history.png) |
 |:--:|
 | *Figure 3: History screen.* |
 
 ## Settings
 
-There are options for changing some of the robotâ€™s configurations in the settings page
+The settings page provided controls for modifying aspects of the study configurations. This included options for adjusting the reminder time (Figure 4.A), robot eye colour, robot volume and touchscreen brightness (Figure 4.B).
 
-![Print screen showing the settings page](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/settings_1.png)
+| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/settings.jpg) | ![B](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/settings_screen_robot_customsiation.png) |
+|:--:|:--:|
+| *Figure 4.A: Settings screen - reminder* | *Figure 4.B: Settings screen - robot customisation.* |
 
+# Error handling
 
-# Error handlening
+Given the long-term nature of the study, robust error management was essential. In the event of a fatal error, an error screen was displayed to inform the participant of the issue. This screen included a description of the error to support debugging and maintain system transparency (Figure 5).
 
-Since this is a long-term study, it was important to be able to handle and manage errors appropriately.
-
-- Error screen: This is displayed in case of a fatal error and it shows the error message being displayed
+| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/connection_error.png) |
+|:--:|
+| *Figure 5: Connection error message.* |
