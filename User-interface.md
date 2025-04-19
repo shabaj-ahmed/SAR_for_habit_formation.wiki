@@ -5,7 +5,7 @@ A screen-based user interface was included to increase transparency around the d
 ## Home
 displays the participant's implementation intention, along with the time of the next scheduled reminder and the number of days remaining in the study (Figure 1.A). To access other screens, participants could click the “Open” button located at the top left corner, which revealed a menu for navigation (Figure 1.B).
 
-| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/home.png) | ![B](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/menu.png) |
+| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/home.png" width="600"/> | <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/menu.png" width="600"/> |
 |:--:|:--:|
 | *Figure 1.A: Home Screen.* | *Figure 1.B: Menu Screen.* |
 
@@ -28,7 +28,7 @@ The history page allowed participants to view their check-in activity over time.
 
 The settings page provided controls for modifying aspects of the study configurations. This included options for adjusting the reminder time (Figure 4.A), robot eye colour, robot volume and touchscreen brightness (Figure 4.B).
 
-| ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/settings.jpg) | ![B](https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/settings_screen_robot_customsiation.png) |
+| <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/settings.jpg" width="600"/> | <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/settings_screen_robot_customsiation.png" width="600"/> |
 |:--:|:--:|
 | *Figure 4.A: Settings screen - reminder* | *Figure 4.B: Settings screen - robot customisation.* |
 
