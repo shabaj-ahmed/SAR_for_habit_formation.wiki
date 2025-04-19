@@ -63,7 +63,7 @@ The communication flow between these layers is managed systematically:
 An illustration of this communication hierarchy and flow between the state machine layers is depicted in Figure 3.
 
 <p align="center">
-  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/state_machine_communication.png" width="300" />
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/state_machine_communication.png" width="500" />
 </p>
 <p align="center"><em>Figure 3: Illustration of the communication flow between the subsumption state machine (SS), finite state machine (FSM), and behaviour tree (BT). The FSM subscribes to queues from both SS and BT and manages state transitions accordingly. The BT subscribes only to the FSM to receive high-level behaviour commands.</em></p>
 
