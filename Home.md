@@ -33,7 +33,7 @@ For the final implementation, a Bash script automates code updates by pulling th
 ### [Installation and Setup](https://github.com/msahmed1/SAR_for_habit_formation/wiki/Installation-and-Setup)
 
 
-### [User Manuel](https://github.com/msahmed1/SAR_for_habit_formation/wiki/User-Manual)
+### [User Manuel](https://github.com/msahmed1/SAR_for_habit_formation/wiki/User-Manual-‐-given-to-participants)
 
 
 ### [User Interface](https://github.com/msahmed1/SAR_for_habit_formation/wiki/User-interface)
