@@ -1,4 +1,4 @@
-During this study, you will be practising a healthy behaviour. The robot will encourage and ask you questions to help you reflect on why this behaviour is important to you.
+During this study, you will be practising a health behaviour. The robot will encourage and ask you questions to help you reflect on why this behaviour is important to you. 
 
 <p align="center">
   <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/raw/master/documentation/hardware_setup.jpg" width="500" />
@@ -7,15 +7,13 @@ During this study, you will be practising a healthy behaviour. The robot will en
 ## Enviroment
 
 * Quiet Location: The robot uses microphones to listen to your responses. Choose a quiet location to ensure it hears you clearly.
-* Good Lighting: The robot relies on its cameras to return to its docking station. Place it in a well-lit area to help it navigate.
-* Manual Return: If the robot cannot return to its charger on its own, please pick it up and place it back on the docking station.
-
+* Good network connection: The quality of your interaction will be dependent on the quality of the internet connection. Please check the router to ensure it has a strong signal.
 
 ## Set up instructions
 
 1. Turn on the WiFi router
     * Press and hold the power button until the indicator light turns on.
-    * The white cable is only providing power to the router; you can disconnect it and put it somewhere else that has a better reception.
+    * The white cable only provides power to the router; you can disconnect it and put it somewhere else that has a better reception.
 2. Turn on the robot
     * Locate the power button on the top of the robot and press it. Wait for the robot to boot up.
 3. Power on the Raspberry Pi
@@ -33,17 +31,14 @@ During this study, you will be practising a healthy behaviour. The robot will en
 * No action is required from you during this interaction.
 
 ## Evening Session – Check-in
-1. After completing your behaviour for the day, open the menu and select the ‘Check-in’.
+1. After completing your behaviour for the day, ‘Open’ the navigation menu and select ‘Check-in’.
 2. Click the green ‘Start Check-In’ button at the bottom of the page.
 3. The robot will leave its docking station and begin asking questions.
 4. Respond verbally to each question.
-5. Once all questions are answered, the robot will return to its docking station automatically.
+5. Once all questions are answered, the robot will return to its docking station.
 
 # Troubleshooting & Tips
-* If the robot does not respond: Ensure the WiFi is on and the robot is powered. Restart the Raspberry Pi if needed.
-* If the robot does not return to its charger: Pick it up and manually place it back on the docking station.
-* If the robot does not understand your response: Try speaking clearly and in a quiet space.
-* If the robot is taking a long time to respond: check if the is the router has a strong internet connection.
-* If the LEDs on the top of the robot are orange then it has lost its internet connection. Check if the WiFi router is on or turn the robot off and back on.
-* You may need to wait a few seconds for the robot to respond to a request. However. If the robot does not respond within a minute, generally, this means it has lost connection and will eventually display an error message asking to reconnect the robot. To reconnect the robot, make sure it’s turned on and then press the reconnect button on the display.
+* If your responses are not understood, try speaking more clearly and in a quiet space.
+* If your responses take a long time to acknowledge, check if the router has a strong internet connection.
+* If the robot does not return to its charger, pick it up and manually place it back at the docking station.
 
