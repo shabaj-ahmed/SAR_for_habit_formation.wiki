@@ -1,16 +1,22 @@
-# Uuser interface
+# User interface
 
-The decision to use a screen was used for transparency of the data collected, and to provide an additional method of interacting with the robot that extends beyond voice dialogue. There are a total of 4 web pages in this user interface. The purpose of the user interface is to provide feedback on what the robot is currently doing and to trigger user events, transparency on what data the robot is processing and edit configurations. The user interface was a Web App written in Flask
+A screen-based user interface was included to increase transparency around the data being collected (DR9) and to provide participants with an additional modality for interacting with the robot beyond voice dialogue. The user interface was implemented as a Web App using Flask and consisted of four main pages: Home, Check-In, History, and Settings. Each screen was designed to support a specific function, such as initiating interactions, tracking progress, or adjusting configuration settings. The interface also provided real-time feedback on the robot’s current state and offered users insight into the data being processed.
 
 ## Home
+displays the participant's implementation intention, along with the time of the next scheduled reminder and the number of days remaining in the study (Figure 1.a). To access other screens, participants could click the “Open” button located at the top left corner, which revealed a menu for navigation (Figure 1.b).
 
-The home screen displays the implementation intention, i.e., the behaviour the participants want to reinforce, the time of the next reminder, and the days remaining.
-
-![Print screen of the home screen layout](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/home.png)
-
-To see the menu and select a new page, the participants click ‘Open’ on the top left of the screen.
-
-![Print screen showing the menu with the four screen options](https://github.com/msahmed1/SAR_for_habit_formation/blob/master/documentation/menu.png)
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/home.png" width="250"/><br>
+      <em>Figure 1.a: Home screen.</em>
+    </td>
+    <td align="center">
+      <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/menu.png" width="250"/><br>
+      <em>Figure 1.b: Menu screen.</em>
+    </td>
+  </tr>
+</table>
 
 
 ## Check-In
