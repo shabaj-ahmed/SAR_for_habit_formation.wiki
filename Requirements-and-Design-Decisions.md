@@ -47,9 +47,9 @@ This local, isolated network ensured system reliability without requiring partic
 
 ## LCD Touchscreen
 A 7-inch official Raspberry Pi touch display, connected via the Display Serial Interface (DSI) connector, was included for three purposes:
-* _Check-in initiation:_ Participants used the touchscreen to manually trigger daily check-in interactions.
-* _System configuration:_ The interface allowed participants to configure specific settings (reminder time, robot eye colour, volume and screen brightness).
-* Data transparency:_ The screen provided a visual representation of logged responses and upcoming interaction schedules, allowing visibility into what the robot was tracking and when.
+* **Check-in initiation:** Participants used the touchscreen to manually trigger daily check-in interactions.
+* **System configuration:** The interface allowed participants to configure specific settings (reminder time, robot eye colour, volume and screen brightness).
+* **Data transparency:** The screen provided a visual representation of logged responses and upcoming interaction schedules, allowing visibility into what the robot was tracking and when.
 
 ## Microphone and Speaker
 An external USB microphone was included to enable speech-based interaction. Since the Vector robot's onboard microphone was not accessible via its SDK, a separate microphone was required to capture participant responses. This was essential for the system's ability to support verbal input.
