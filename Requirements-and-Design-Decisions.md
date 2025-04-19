@@ -26,7 +26,7 @@ To support autonomous, real-world deployment in participants' homes, the system 
 <p align="center"><em>Figure 1: Hardware setup used for in-home deployment of the SAR system. The Raspberry Pi 5 served as the central controller, connected to a touchscreen (via the DSI connector), an external USB microphone, an external USB speaker, Vector Robot and a portable 4G Wi-Fi router, which established a local network for communicating with the Vector robot. All peripherals were powered via the Raspberry Pi's USB ports, and the system operated from a single USB-C 5A power supply.</em></p>
 
 <p align="center">
-  <img src="https://github.com/msahmed1/SAR_for_habit_formation/raw/master/documentation/robot_interaction.jpg" width="600" />
+  <img src="https://github.com/msahmed1/SAR_for_habit_formation/raw/master/documentation/hardware_setup.jpg" width="500" />
 </p>
 <p align="center"><em>Figure 2: This image shows how the hardware was positioned during the study. The robot is placed in front of the touchscreen, and the WiFi router is placed nearby.</em></p>
 
