@@ -5,24 +5,9 @@ A screen-based user interface was included to increase transparency around the d
 ## Home
 displays the participant's implementation intention, along with the time of the next scheduled reminder and the number of days remaining in the study (Figure 1.a). To access other screens, participants could click the “Open” button located at the top left corner, which revealed a menu for navigation (Figure 1.b).
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/home.png" width="250"/><br>
-      <em>Figure 1.a: Home screen.</em>
-    </td>
-    <td align="center">
-      <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/menu.png" width="250"/><br>
-      <em>Figure 1.b: Menu screen.</em>
-    </td>
-  </tr>
-</table>
-
 | ![A](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/home.png) | ![B](https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/menu.png) |
 |:--:|:--:|
-| *Figure 1: Home Screen.* | *Figure 1: Menu Screen.* |
-
-
+| *Figure 1.A: Home Screen.* | *Figure 1.B: Menu Screen.* |
 
 ## Check-In
 
