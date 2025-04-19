@@ -10,6 +10,7 @@
 
 # Further improvements
 
+
 **Enhancing the Robot's Personality & Interactions**
 
 * Introduce character-based interaction styles (e.g., explainer, empathiser, encourager, challenger).
