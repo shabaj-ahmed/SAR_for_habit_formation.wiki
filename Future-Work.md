@@ -7,9 +7,7 @@
     2.  The Vector library runs as synchronously (blocking code), meaning that each request must be completed before another can begin. As a result, it has been isolated in its own service and, therefore, runs in a separate thread. This limitation prevents combining behaviour such as text-to-speech and animation.
     3.  When a request is made to the robot, it can take up to 30 seconds to be notified that the request has failed to complete or if the robot has lost connection. An automatic retry and reconnect have been implemented, but it can take up to one minute to reconnect and perform the requested behaviour. Additionally, we periodically check the robot connection and display an error dialogue to reconnect to the robot if it loses connection. If the robot fails to reconnect through the dialogue box prompt, we have requested participants to restart the Wi-Fi, robot, and Raspberry Pi and re-attempt the interaction.
 
-
-# Further improvements
-
+# Further improvements
 
 **Enhancing the Robot's Personality & Interactions**
 
