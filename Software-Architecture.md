@@ -23,10 +23,10 @@ This architecture facilitates systematic progress tracking (DR4) and supports th
 
 ## Advantages of This Approach
 
-- _Centralised Decision Making:_ The state machines act as a central point for decision-making, ensuring that the robot's state is always considered before any action is taken, preventing conflicts.
-- _Consistency in Behaviour:_ Ensures predictable and logical interactions. For every state transition, there is a cleanup and setup procedure to manage the transitions safely.
-- _Stateless:_ All service states and configurations are stored in a centralised SQL database, ensuring fault tolerance.
-- _Scalability:_ New states and complex behaviours are easier to add and manage.
+- **Centralised Decision Making:** The state machines act as a central point for decision-making, ensuring that the robot's state is always considered before any action is taken, preventing conflicts.
+- **Consistency in Behaviour:** Ensures predictable and logical interactions. For every state transition, there is a cleanup and setup procedure to manage the transitions safely.
+- **Stateless:** All service states and configurations are stored in a centralised SQL database, ensuring fault tolerance.
+- **Scalability:** New states and complex behaviours are easier to add and manage.
 
 This event-based architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness. While there is inherent latency involved, since this application is not safety critical, the small amount of latency experienced is acceptable.
 
