@@ -18,6 +18,6 @@ The study comprised four phases:
 * _Post study:_ Final questionnaires and interviews assessing the experience, perceptions, and effectiveness of the intervention.
 
 <p align="center">
-  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/experiment_procedure.png" width="400"/>
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/experiment_procedure.png" width="300"/>
 </p>
 <p align="center"><em>Figure 1: Visual representation of the study procedure. Participants completed onboarding and priming sessions before being randomly assigned to either the robot-assisted or screen-only condition for the 21-day study period. The two conditions converged again for the final post-study interview and questionnaires.</em></p>
