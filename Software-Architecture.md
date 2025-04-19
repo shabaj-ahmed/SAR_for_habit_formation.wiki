@@ -3,7 +3,7 @@ This project adopts a microservice architecture, where each service is designed 
 Figure 1 presents an overview of the system architecture, including all active services and the MQTT topics used for communication. This diagram serves to illustrate how loosely coupled services interact to create a cohesive robot behaviour control system.
 
 <p align="center">
-  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/system_architecture.png" width="600" />
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/system_architecture.png" />
 </p>
 <p align="center"><em>Figure 1: Overview of the system architecture showing all stateless services and the MQTT messages exchanged between them. Each service communicates through specific topics to maintain a modular and loosely coupled system.</em></p>
 
@@ -15,7 +15,7 @@ An event-driven communication model is employed to ensure the robot responds dyn
 This event-based architecture provides a clear separation between reactive and deliberative actions while ensuring near real-time responsiveness. Figure 2 illustrates the FSM used in the deliberative layer, showing its two high-level states: \textit{active} and \textit{error}, and the sub-states that can only be entered from the active state.
 
 <p align="center">
-  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/FSM_states.png" width="600" />
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/FSM_states.png" width="300" />
 </p>
 <p align="center"><em>Figure 2: Hierarchy of states within the finite state machine (FSM). The system transitions between two high-level states: *active* and *error*. From the *active* state, it can enter sub-states such as *interacting*, *configuring*, and *reminding*.</em></p>
 
@@ -63,7 +63,7 @@ The communication flow between these layers is managed systematically:
 An illustration of this communication hierarchy and flow between the state machine layers is depicted in Figure 3.
 
 <p align="center">
-  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/state_machine_communication.png" width="600" />
+  <img src="https://github.com/shabaj-ahmed/SAR_for_habit_formation/blob/master/documentation/state_machine_communication.png" width="300" />
 </p>
 <p align="center"><em>Figure 3: Illustration of the communication flow between the subsumption state machine (SS), finite state machine (FSM), and behaviour tree (BT). The FSM subscribes to queues from both SS and BT and manages state transitions accordingly. The BT subscribes only to the FSM to receive high-level behaviour commands.</em></p>
 
